@@ -1,1 +1,0 @@
-Descrpcion de la solucion planteada
